@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0c1a2c"/>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#c7a05c" stroke-width="1.5"/>
+  <circle cx="600" cy="230" r="70" fill="none" stroke="#c7a05c" stroke-width="1.6"/>
+  <text x="600" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#c7a05c">TB</text>
+  <text x="600" y="360" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#fbf8f2">Bhardwaj Legal Associates</text>
+  <text x="600" y="410" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="4" fill="#ddc084">ADVOCATE TANMAY BHARDWAJ</text>
+  <text x="600" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="2" fill="#f5efe2">STRATEGIC LEGAL ADVISORY &amp; DOCUMENTATION</text>
+</svg>

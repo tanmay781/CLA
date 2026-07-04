@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #070f1c;
+  --navy-900: #0c1a2c;
+  --navy-800: #132537;
+  --navy-700: #1c3350;
+  --navy-600: #294769;
+
+  --gold-200: #ecd9ac;
+  --gold-300: #ddc084;
+  --gold-400: #c7a05c;
+  --gold-500: #ac8446;
+  --gold-600: #8c6a37;
+
+  --cream-50: #fbf8f2;
+  --cream-100: #f5efe2;
+  --cream-200: #ece2cb;
+
+  --ink-900: #16171a;
+  --ink-700: #3d3f45;
+
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-jost);
+}
+
+@theme inline {
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-navy-600: var(--navy-600);
+
+  --color-gold-200: var(--gold-200);
+  --color-gold-300: var(--gold-300);
+  --color-gold-400: var(--gold-400);
+  --color-gold-500: var(--gold-500);
+  --color-gold-600: var(--gold-600);
+
+  --color-cream-50: var(--cream-50);
+  --color-cream-100: var(--cream-100);
+  --color-cream-200: var(--cream-200);
+
+  --color-ink-900: var(--ink-900);
+  --color-ink-700: var(--ink-700);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream-50);
+  color: var(--ink-900);
+  font-family: var(--font-sans), sans-serif;
+}
+
+h1, h2, h3, h4,
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+/* subtle paper-grain texture used on cream sections */
+.grain {
+  position: relative;
+}
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+}
+
+/* hairline gold rule */
+.rule-gold {
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold-400), transparent);
+}
+
+.rule-gold-center {
+  height: 1px;
+  width: 64px;
+  background: var(--gold-400);
+}
+
+/* animated underline link */
+.link-underline {
+  position: relative;
+  text-decoration: none;
+}
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 1px;
+  width: 0;
+  background: var(--gold-400);
+  transition: width 0.3s ease;
+}
+.link-underline:hover::after {
+  width: 100%;
+}
+
+/* fade-up reveal, orchestrated with animation-delay per element */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes seal-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.seal-spin-slow {
+  animation: seal-spin 22s linear infinite;
+}
+
+::selection {
+  background: var(--gold-300);
+  color: var(--navy-950);
+}
+
+/* thin custom scrollbar for a refined feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream-100);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-400);
+  border-radius: 6px;
+}
