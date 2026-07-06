@@ -62,7 +62,7 @@ export default function Hero() {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="rounded-sm bg-gold-400 px-7 py-3 font-sans text-[13px] uppercase tracking-[0.16em] text-navy-950 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-gold-300"
+                className="rounded-sm bg-gold-400 px-7 py-3 font-sans text-[13px] uppercase tracking-[0.16em] text-navy-950 shadow-[0_8px_24px_-6px_rgba(199,160,92,0.55)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-300 hover:shadow-[0_12px_28px_-6px_rgba(199,160,92,0.65)]"
               >
                 Schedule a Consultation
               </Link>

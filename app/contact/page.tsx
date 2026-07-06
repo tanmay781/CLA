@@ -54,7 +54,7 @@ export default function ContactPage() {
 
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-400 text-gold-600">
+                  <span className="card-shadow flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-400 bg-cream-50 text-gold-600">
                     <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M6.6 10.8c1.5 3 4 5.4 7 7l2.3-2.3c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1v3.4c0 .6-.4 1-1 1C10.6 21.2 2.8 13.4 2.8 3.2c0-.6.4-1 1-1H7.2c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8Z"/></svg>
                   </span>
                   <div>
@@ -71,7 +71,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-400 text-gold-600">
+                  <span className="card-shadow flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-400 bg-cream-50 text-gold-600">
                     <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M3 6.5 12 13l9-6.5"/><rect x="3" y="4.5" width="18" height="15" rx="1.5"/></svg>
                   </span>
                   <div>
@@ -88,7 +88,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-400 text-gold-600">
+                  <span className="card-shadow flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-400 bg-cream-50 text-gold-600">
                     <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M12 21s7-6.5 7-11.5A7 7 0 0 0 5 9.5C5 14.5 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
                   </span>
                   <div>
@@ -119,7 +119,7 @@ export default function ContactPage() {
           </Reveal>
 
           <Reveal delay={0.12}>
-            <div className="border border-navy-900/10 bg-cream-100 p-8 sm:p-10">
+            <div className="card-shadow-lg rounded-sm border border-navy-900/10 bg-cream-100 p-8 sm:p-10">
               <h3 className="font-display text-2xl text-navy-900">
                 Submit an Enquiry
               </h3>

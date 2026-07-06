@@ -41,7 +41,7 @@ export default function Navbar() {
           <MonogramSeal className="h-9 w-9 shrink-0 text-gold-400 transition-transform duration-700 group-hover:rotate-[25deg] xl:h-10 xl:w-10" />
           <span className="whitespace-nowrap font-display text-base tracking-wide text-cream-50 sm:text-lg xl:text-xl">
             Bhardwaj Legal
-            <span className="text-gold-400"> Associates</span>
+            <span className="text-gold-400"> Associates</span> (BLA)
           </span>
         </Link>
 
@@ -57,10 +57,10 @@ export default function Navbar() {
           ))}
         </div>
 
-        <div className="hidden items-center xl:flex">
+        <div className="hidden xl:flex">
           <Link
             href="/contact"
-            className="whitespace-nowrap rounded-sm border border-gold-400 px-4 py-2 font-sans text-[11px] uppercase tracking-[0.14em] text-gold-300 transition-all duration-300 hover:bg-gold-400 hover:text-navy-950"
+            className="whitespace-nowrap rounded-sm border border-gold-400 px-5 py-2 font-sans text-[12px] uppercase tracking-[0.14em] text-gold-300 transition-all duration-300 hover:bg-gold-400 hover:text-navy-950"
           >
             Reach Us
           </Link>
@@ -102,6 +102,13 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
+          <Link
+            href="/contact"
+            onClick={() => setOpen(false)}
+            className="mt-4 rounded-sm bg-gold-400 px-6 py-3 text-center font-sans text-[13px] uppercase tracking-[0.16em] text-navy-950 transition-colors hover:bg-gold-300"
+          >
+            Reach Us
+          </Link>
         </div>
       </div>
     </header>

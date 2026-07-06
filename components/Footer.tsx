@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="flex items-center gap-3">
             <MonogramSeal className="h-11 w-11 text-gold-400" />
             <span className="font-display text-xl text-cream-50">
-              Bhardwaj Legal <span className="text-gold-400">Associates</span>
+              Bhardwaj Legal <span className="text-gold-400">Associates</span> (BLA)
             </span>
           </div>
           <p className="mt-5 max-w-sm font-sans text-sm leading-relaxed text-cream-100/70">
@@ -19,9 +19,13 @@ export default function Footer() {
             individuals, startups, businesses, and organizations — grounded in
             precision, confidentiality, and practical results.
           </p>
-          <div className="mt-6 flex items-center gap-2 text-gold-300">
-            <div className="rule-gold-center" />
-          </div>
+          <div className="mt-6 rule-gold-center" />
+          <Link
+            href="/contact"
+            className="mt-6 inline-block rounded-sm border border-gold-400 px-6 py-2.5 font-sans text-[12px] uppercase tracking-[0.16em] text-gold-300 transition-all duration-300 hover:bg-gold-400 hover:text-navy-950"
+          >
+            Reach Us
+          </Link>
         </div>
 
         <div>

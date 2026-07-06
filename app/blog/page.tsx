@@ -58,7 +58,7 @@ export default async function BlogIndexPage() {
               <Reveal>
                 <Link
                   href={`/blog/${featured.slug}`}
-                  className="group grid overflow-hidden border border-navy-900/10 bg-cream-100 lg:grid-cols-[0.9fr_1.1fr]"
+                  className="card-shadow-lg card-lift group grid overflow-hidden rounded-sm border border-navy-900/10 bg-cream-100 lg:grid-cols-[0.9fr_1.1fr]"
                 >
                   <div className="relative flex items-center justify-center bg-navy-950 p-10 lg:p-14">
                     {featured.coverImage ? (
@@ -96,7 +96,7 @@ export default async function BlogIndexPage() {
                     <Reveal key={post.slug} delay={(i % 3) * 0.08}>
                       <Link
                         href={`/blog/${post.slug}`}
-                        className="group flex h-full flex-col overflow-hidden border border-navy-900/10 bg-cream-50 transition-colors duration-300 hover:border-gold-400"
+                        className="card-shadow card-lift group flex h-full flex-col overflow-hidden rounded-sm border border-navy-900/10 bg-cream-50 transition-colors duration-300 hover:border-gold-400"
                       >
                         {post.coverImage && (
                           // eslint-disable-next-line @next/next/no-img-element

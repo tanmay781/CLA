@@ -19,18 +19,20 @@ function DocCard({
 }) {
   return (
     <Reveal delay={delay} className="h-full">
-      <div className="flex h-full flex-col border border-navy-900/10 bg-cream-50">
-        <div className="flex items-center gap-3 bg-navy-950 px-7 py-5">
-          <span className="text-gold-400">{icon}</span>
+      <div className="card-shadow card-lift flex h-full flex-col overflow-hidden rounded-sm border border-navy-900/10 bg-cream-50">
+        <div className="flex items-center gap-4 bg-navy-950 px-7 py-5">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-400/40 bg-navy-800 text-gold-400">
+            {icon}
+          </span>
           <h3 className="font-display text-lg text-cream-50">{title}</h3>
         </div>
-        <ul className="grid flex-1 grid-cols-1 gap-x-6 gap-y-3 p-7 sm:grid-cols-2">
+        <ul className="grid flex-1 grid-cols-1 gap-x-6 gap-y-3.5 p-7 sm:grid-cols-2">
           {items.map((item) => (
             <li
               key={item}
-              className="flex items-start gap-2 font-sans text-[13.5px] leading-snug text-ink-700"
+              className="flex items-start gap-2.5 font-sans text-[13.5px] leading-snug text-ink-700"
             >
-              <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold-500" />
+              <span className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-gold-500" />
               {item}
             </li>
           ))}

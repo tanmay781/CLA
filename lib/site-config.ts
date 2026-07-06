@@ -21,7 +21,6 @@ export const navLinks = [
   { label: "Practice Areas", href: "/#practice-areas" },
   { label: "Documentation", href: "/#documentation" },
   { label: "Blog", href: "/blog" },
-  { label: "Reach Us", href: "/contact" },
 ] as const;
 
 export const areasOfLaw = [

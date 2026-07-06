@@ -18,11 +18,11 @@ export default function Litigation() {
         <div className="mt-16 grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
           {litigationServices.map((service, i) => (
             <Reveal key={service} delay={(i % 3) * 0.06}>
-              <div className="flex items-start gap-3 border-b border-cream-100/10 pb-4">
-                <span className="mt-1.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-gold-400 text-[10px] text-gold-400">
+              <div className="group flex items-start gap-3 border-b border-cream-100/10 pb-4 transition-colors duration-300 hover:border-gold-400/50">
+                <span className="mt-1.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-gold-400 text-[10px] text-gold-400 transition-colors duration-300 group-hover:bg-gold-400 group-hover:text-navy-950">
                   &#10003;
                 </span>
-                <p className="font-sans text-[14px] leading-relaxed text-cream-100/85">
+                <p className="font-sans text-[14px] leading-relaxed text-cream-100/85 transition-colors duration-300 group-hover:text-cream-50">
                   {service}
                 </p>
               </div>

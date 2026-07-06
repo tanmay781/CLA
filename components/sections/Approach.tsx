@@ -32,7 +32,7 @@ export default function Approach() {
             return (
               <Reveal key={pillar.title} delay={i * 0.1}>
                 <div className="flex gap-5 border-b border-navy-900/10 pb-8 last:border-none last:pb-0">
-                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-navy-950 text-gold-400">
+                  <div className="card-shadow flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-navy-950 text-gold-400">
                     <Icon className="h-6 w-6" />
                   </div>
                   <div>

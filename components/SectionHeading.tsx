@@ -25,9 +25,13 @@ export default function SectionHeading({
       >
         {title}
       </h2>
-      <div
-        className={`mt-4 rule-gold-center ${align === "center" ? "mx-auto" : ""}`}
-      />
+      {align === "center" ? (
+        <div className="mt-5 rule-ornament text-gold-400">
+          <span />
+        </div>
+      ) : (
+        <div className="mt-5 rule-gold-center" />
+      )}
     </div>
   );
 }

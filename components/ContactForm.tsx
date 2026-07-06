@@ -156,7 +156,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="w-full rounded-sm bg-navy-950 px-8 py-4 font-sans text-[13px] uppercase tracking-[0.18em] text-cream-50 transition-colors duration-300 hover:bg-gold-400 hover:text-navy-950 disabled:cursor-not-allowed disabled:opacity-60"
+        className="w-full rounded-sm bg-navy-950 px-8 py-4 font-sans text-[13px] uppercase tracking-[0.18em] text-cream-50 shadow-[0_10px_28px_-10px_rgba(7,15,28,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-400 hover:text-navy-950 hover:shadow-[0_10px_28px_-10px_rgba(199,160,92,0.55)] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
       >
         {status === "submitting" ? "Sending..." : "Submit Enquiry"}
       </button>
