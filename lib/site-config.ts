@@ -137,3 +137,26 @@ export const approachPillars = [
       "Strategic advice and practical solutions that deliver measurable results.",
   },
 ] as const;
+
+export const team = [
+  {
+    name: "Adv. Pavan Sharma",
+    role: "Senior Counsel",
+    image: "/images/pavan-sharma.jpeg",
+  },
+  {
+    name: "Dr. Suresh Choudhary",
+    role: "Senior Counsel",
+    image: "/images/suresh-choudhary.jpeg",
+  },
+  {
+    name: "Shruti Soni",
+    role: "Associate",
+    image: "/images/shruti-soni.jpeg",
+  },
+  {
+    name: "Neetu Vatwani",
+    role: "Associate",
+    image: "/images/neetu-vatwani.jpeg",
+  },
+] as const;
