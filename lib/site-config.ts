@@ -1,6 +1,6 @@
 export const siteConfig = {
-  firmName: "Bhardwaj Legal Associates",
-  firmShort: "BLA",
+  firmName: "CaseCraft Law Associates",
+  firmShort: "CLA",
   tagline: "Strategic Legal Advisory & Documentation",
   partnerName: "Adv. Tanmay Bhardwaj",
   partnerTitle: "Managing Partner",

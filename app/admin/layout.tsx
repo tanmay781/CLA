@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: {
     default: "Admin",
-    template: "%s | BLA Admin",
+    template: "%s | CLA Admin",
   },
   robots: { index: false, follow: false },
 };

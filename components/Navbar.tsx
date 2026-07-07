@@ -40,8 +40,8 @@ export default function Navbar() {
         >
           <MonogramSeal className="h-9 w-9 shrink-0 text-gold-400 transition-transform duration-700 group-hover:rotate-[25deg] xl:h-10 xl:w-10" />
           <span className="whitespace-nowrap font-display text-base tracking-wide text-cream-50 sm:text-lg xl:text-xl">
-            Bhardwaj Legal
-            <span className="text-gold-400"> Associates</span> (BLA)
+            CaseCraft Law
+            <span className="text-gold-400"> Associates</span> (CLA)
           </span>
         </Link>
 

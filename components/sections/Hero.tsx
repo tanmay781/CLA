@@ -29,7 +29,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={0.18}>
             <p className="mt-6 font-sans text-sm uppercase tracking-[0.2em] text-gold-300">
-              Founder &mdash; Bhardwaj Legal Associates
+              Founder &mdash; CaseCraft Law Associates
             </p>
           </Reveal>
           <Reveal delay={0.24}>

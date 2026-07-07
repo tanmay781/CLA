@@ -47,7 +47,7 @@ function LoginForm() {
             SEO Admin Panel
           </h1>
           <p className="mt-1 font-sans text-xs uppercase tracking-[0.2em] text-gold-300">
-            Bhardwaj Legal Associates
+            CaseCraft Law Associates (CLA)
           </p>
         </div>
 

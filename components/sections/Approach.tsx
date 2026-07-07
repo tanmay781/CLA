@@ -17,7 +17,7 @@ export default function Approach() {
           </h2>
           <div className="mt-5 h-px w-16 bg-gold-400" />
           <p className="mt-6 max-w-md font-sans text-[15px] leading-relaxed text-ink-700">
-            At Bhardwaj Legal Associates, we believe that effective legal
+            At CaseCraft Law Associates, we believe that effective legal
             solutions are built on understanding, clarity, and precision. We
             strive to protect our clients&rsquo; interests by offering timely
             advice, well-drafted documents, and strong representation. Our

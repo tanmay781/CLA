@@ -66,7 +66,7 @@ export async function POST(req: NextRequest) {
       to: recipient,
       replyTo: undefined,
       subject: `New Enquiry — ${areaOfLaw} — ${name}`,
-      text: `New enquiry received via bhardwajlegal.com\n\nName: ${name}\nPhone: ${phone}\nArea of Law: ${areaOfLaw}\n\nDescription:\n${description}`,
+      text: `New enquiry received via the ${siteConfig.firmName} website\n\nName: ${name}\nPhone: ${phone}\nArea of Law: ${areaOfLaw}\n\nDescription:\n${description}`,
       html: `
         <div style="font-family: Georgia, serif; color: #16171a;">
           <h2 style="color:#0c1a2c;">New Enquiry — ${siteConfig.firmName}</h2>

@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="flex items-center gap-3">
             <MonogramSeal className="h-11 w-11 text-gold-400" />
             <span className="font-display text-xl text-cream-50">
-              Bhardwaj Legal <span className="text-gold-400">Associates</span> (BLA)
+              CaseCraft Law <span className="text-gold-400">Associates</span> (CLA)
             </span>
           </div>
           <p className="mt-5 max-w-sm font-sans text-sm leading-relaxed text-cream-100/70">

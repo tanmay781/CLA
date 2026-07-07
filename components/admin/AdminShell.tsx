@@ -30,7 +30,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           <MonogramSeal className="h-9 w-9 text-gold-400" />
           <div>
             <p className="font-display text-base leading-tight text-cream-50">
-              BLA Admin
+              CLA Admin
             </p>
             <p className="text-[11px] uppercase tracking-[0.16em] text-gold-300/80">
               SEO Panel
@@ -81,7 +81,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
         <header className="flex items-center justify-between border-b border-navy-900/10 bg-cream-50 px-6 py-4 sm:hidden">
           <div className="flex items-center gap-2">
             <MonogramSeal className="h-7 w-7 text-gold-600" />
-            <span className="font-display text-base text-navy-900">BLA Admin</span>
+            <span className="font-display text-base text-navy-900">CLA Admin</span>
           </div>
           <button
             onClick={handleLogout}

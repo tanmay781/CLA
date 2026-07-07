@@ -47,9 +47,9 @@ const SEED_META: Record<PageMetaKey, PageMetaEntry> = {
   global: {
     title: `${siteConfig.firmName} | Advocate Tanmay Bhardwaj, Jaipur`,
     description:
-      "Bhardwaj Legal Associates, led by Advocate Tanmay Bhardwaj, provides strategic legal advisory, contract drafting, deed preparation, corporate advisory, compliance, and dispute resolution services in Jaipur, Rajasthan.",
+      "CaseCraft Law Associates, led by Advocate Tanmay Bhardwaj, provides strategic legal advisory, contract drafting, deed preparation, corporate advisory, compliance, and dispute resolution services in Jaipur, Rajasthan.",
     keywords:
-      "Bhardwaj Legal Associates, Advocate Tanmay Bhardwaj, lawyer Jaipur, contract drafting Jaipur, civil litigation Jaipur, property lawyer Rajasthan",
+      "CaseCraft Law Associates, Advocate Tanmay Bhardwaj, lawyer Jaipur, contract drafting Jaipur, civil litigation Jaipur, property lawyer Rajasthan",
     ogTitle: `${siteConfig.firmName} | Advocate Tanmay Bhardwaj`,
     ogDescription:
       "Strategic legal advisory, contract drafting, deed preparation, corporate advisory, and dispute resolution in Jaipur, Rajasthan.",
@@ -58,7 +58,7 @@ const SEED_META: Record<PageMetaKey, PageMetaEntry> = {
   "/": {
     title: "Home",
     description:
-      "Bhardwaj Legal Associates, led by Advocate Tanmay Bhardwaj, offers strategic legal advisory, contract drafting, deed preparation, corporate advisory, compliance, and dispute resolution in Jaipur, Rajasthan.",
+      "CaseCraft Law Associates, led by Advocate Tanmay Bhardwaj, offers strategic legal advisory, contract drafting, deed preparation, corporate advisory, compliance, and dispute resolution in Jaipur, Rajasthan.",
     keywords: "advocate Jaipur, legal advisory Jaipur, contract drafting, civil litigation",
     ogTitle: `Home | ${siteConfig.firmName}`,
     ogDescription:
@@ -68,11 +68,11 @@ const SEED_META: Record<PageMetaKey, PageMetaEntry> = {
   "/contact": {
     title: "Reach Us",
     description:
-      "Contact Bhardwaj Legal Associates in Jaipur, Rajasthan. Speak with Advocate Tanmay Bhardwaj about contract drafting, deeds, corporate advisory, and dispute resolution.",
+      "Contact CaseCraft Law Associates in Jaipur, Rajasthan. Speak with Advocate Tanmay Bhardwaj about contract drafting, deeds, corporate advisory, and dispute resolution.",
     keywords: "contact advocate Jaipur, legal consultation Jaipur",
     ogTitle: `Reach Us | ${siteConfig.firmName}`,
     ogDescription:
-      "Contact Bhardwaj Legal Associates in Jaipur, Rajasthan for a legal consultation.",
+      "Contact CaseCraft Law Associates in Jaipur, Rajasthan for a legal consultation.",
     ogImage: "/og-image.svg",
   },
   "/blog": {
@@ -101,7 +101,7 @@ const SEED_BLOGS = [
       "A Non-Disclosure Agreement (NDA) should clearly define what qualifies as 'Confidential Information', carve out standard exclusions (information already in the public domain, independently developed information, or information required to be disclosed by law), and specify the duration for which the obligation of confidentiality survives — often extending beyond the term of the underlying business relationship.",
       "Equally important are the remedies available on breach. A well-drafted NDA will specify whether the aggrieved party is entitled to injunctive relief, liquidated damages, or both, and will identify the appropriate forum and governing law for dispute resolution. Vague or one-sided NDAs often fail precisely at the moment they are needed most — during litigation.",
       "For startups engaging with vendors, freelancers, or prospective investors, a mutual NDA (as opposed to a unilateral one) is usually more appropriate and signals professionalism during negotiations.",
-      "At Bhardwaj Legal Associates, we draft NDAs that are specific to the nature of the disclosure, the industry, and the commercial relationship — rather than relying on boilerplate language that offers little real protection.",
+      "At CaseCraft Law Associates, we draft NDAs that are specific to the nature of the disclosure, the industry, and the commercial relationship — rather than relying on boilerplate language that offers little real protection.",
     ].join("\n\n"),
   },
   {

@@ -22,7 +22,18 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  if (!(await verifyAdminCredentials(username, password))) {
+  let valid: boolean;
+  try {
+    valid = await verifyAdminCredentials(username, password);
+  } catch (err) {
+    console.error("[login] Database error while verifying credentials:", err);
+    return NextResponse.json(
+      { error: "Unable to reach the database. Please try again shortly." },
+      { status: 503 }
+    );
+  }
+
+  if (!valid) {
     return NextResponse.json(
       { error: "Invalid username or password." },
       { status: 401 }

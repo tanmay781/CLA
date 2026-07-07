@@ -38,6 +38,38 @@ export default function BlogForm({ mode, blog }: Props) {
 
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
+  const [uploading, setUploading] = useState(false);
+  const [uploadError, setUploadError] = useState("");
+
+  async function handleCoverImageUpload(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    e.target.value = "";
+    if (!file) return;
+
+    setUploading(true);
+    setUploadError("");
+
+    try {
+      const formData = new FormData();
+      formData.append("file", file);
+      const res = await fetch("/api/admin/upload", {
+        method: "POST",
+        body: formData,
+      });
+
+      if (!res.ok) {
+        const body = await res.json().catch(() => ({}));
+        throw new Error(body.error || "Upload failed.");
+      }
+
+      const { url } = await res.json();
+      setCoverImage(url);
+    } catch (err) {
+      setUploadError(err instanceof Error ? err.message : "Upload failed.");
+    } finally {
+      setUploading(false);
+    }
+  }
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
@@ -132,26 +164,56 @@ export default function BlogForm({ mode, blog }: Props) {
           </Field>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2">
-          <Field label="Publish Date">
-            <input
-              type="date"
-              required
-              value={date}
-              onChange={(e) => setDate(e.target.value)}
-              className={inputClass}
-            />
-          </Field>
+        <Field label="Publish Date">
+          <input
+            type="date"
+            required
+            value={date}
+            onChange={(e) => setDate(e.target.value)}
+            className={inputClass}
+          />
+        </Field>
 
-          <Field label="Cover Image URL (optional)">
-            <input
-              value={coverImage}
-              onChange={(e) => setCoverImage(e.target.value)}
-              placeholder="/images/my-cover.jpg"
-              className={inputClass}
-            />
-          </Field>
-        </div>
+        <Field label="Cover Image (shown with the blog article)">
+          <div className="mt-1.5 flex items-start gap-4">
+            {coverImage ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={coverImage}
+                alt="Cover preview"
+                className="h-20 w-32 shrink-0 rounded-sm border border-navy-900/15 object-cover"
+              />
+            ) : (
+              <div className="flex h-20 w-32 shrink-0 items-center justify-center rounded-sm border border-dashed border-navy-900/20 font-sans text-[11px] text-ink-700/60">
+                No image
+              </div>
+            )}
+            <div className="flex-1 space-y-2">
+              <label className="inline-block cursor-pointer rounded-sm border border-navy-900/15 bg-cream-50 px-4 py-2 font-sans text-xs uppercase tracking-[0.14em] text-navy-900 transition-colors hover:border-gold-500">
+                {uploading ? "Uploading..." : coverImage ? "Replace Image" : "Upload Image"}
+                <input
+                  type="file"
+                  accept="image/*"
+                  onChange={handleCoverImageUpload}
+                  disabled={uploading}
+                  className="hidden"
+                />
+              </label>
+              {coverImage && (
+                <button
+                  type="button"
+                  onClick={() => setCoverImage("")}
+                  className="ml-3 font-sans text-xs text-ink-700/70 underline hover:text-red-700"
+                >
+                  Remove
+                </button>
+              )}
+              {uploadError && (
+                <p className="font-sans text-xs text-red-700">{uploadError}</p>
+              )}
+            </div>
+          </div>
+        </Field>
 
         <Field label="Excerpt (shown on the blog card)">
           <textarea

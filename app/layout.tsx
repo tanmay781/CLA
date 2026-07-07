@@ -48,7 +48,7 @@ export async function generateMetadata(): Promise<Metadata> {
       images: [meta.ogImage],
     },
     icons: {
-      icon: "/favicon.svg",
+      icon: "/images/Logo.png",
     },
   };
 }
